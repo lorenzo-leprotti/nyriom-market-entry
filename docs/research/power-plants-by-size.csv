@@ -1,0 +1,11 @@
+﻿size_rank,plant,fuel,operator_per_eia,net_summer_capacity_mw_2024,on_our_list,reason,source
+1,Vogtle,Nuclear,Georgia Power,4530,yes,"1,000 MW or more","https://www.eia.gov/electricity/state/georgia/state_tables.php (Table 2A, 2024)"
+2,Bowen,Coal,Georgia Power,3200,yes,"1,000 MW or more","https://www.eia.gov/electricity/state/georgia/state_tables.php (Table 2A, 2024)"
+3,Scherer,Coal,Georgia Power,2580,yes,"1,000 MW or more","https://www.eia.gov/electricity/state/georgia/state_tables.php (Table 2A, 2024)"
+4,Jack McDonough,Natural gas,Georgia Power,2535,yes,"1,000 MW or more","https://www.eia.gov/electricity/state/georgia/state_tables.php (Table 2A, 2024)"
+5,Edwin I Hatch,Nuclear,Georgia Power,1759,yes,"1,000 MW or more","https://www.eia.gov/electricity/state/georgia/state_tables.php (Table 2A, 2024)"
+6,Thomas A Smith Energy Facility,Natural gas,Oglethorpe Power,1353,yes,"1,000 MW or more","https://www.eia.gov/electricity/state/georgia/state_tables.php (Table 2A, 2024)"
+7,McIntosh Combined Cycle Facility,Natural gas,Georgia Power,1315.6,yes,"1,000 MW or more","https://www.eia.gov/electricity/state/georgia/state_tables.php (Table 2A, 2024)"
+8,Wansley Combined Cycle,Natural gas,Southern Power,1184.8,yes,"1,000 MW or more","https://www.eia.gov/electricity/state/georgia/state_tables.php (Table 2A, 2024)"
+9,Rocky Mountain,Pumped-storage hydro,Oglethorpe Power,1035,no,"Over 1,000 MW, but hydro is not one of the screened-in industries","https://www.eia.gov/electricity/state/georgia/state_tables.php (Table 2A, 2024)"
+10,Tenaska Georgia Generation Facility,Natural gas,Tenaska Georgia Partners,945,no,"Under 1,000 MW","https://www.eia.gov/electricity/state/georgia/state_tables.php (Table 2A, 2024)"

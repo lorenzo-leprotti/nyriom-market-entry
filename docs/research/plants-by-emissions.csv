@@ -1,0 +1,30 @@
+﻿industry,plant_as_named_by_epa,city,tonnes_co2e_excluding_biomass,tonnes_co2_from_biomass,total,passes_25000_minimum,source
+Chemicals,"PCS NITROGEN FERTILIZER, L.P.",AUGUSTA,1566702,0,1566702,yes,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1004340/YEAR/2023/JSON
+Chemicals,"Kraton Chemical, LLC",Savannah,57542,0,57542,yes,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1002542/YEAR/2023/JSON
+Chemicals,SNF Holding Company,RICEBORO,56391,0,56391,yes,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1003157/YEAR/2023/JSON
+Chemicals,"SOLVAY SPECIALTY POLYMERS USA, LLC",AUGUSTA,51567,0,51567,yes,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1001748/YEAR/2023/JSON
+Chemicals,Symrise,BRUNSWICK,27209,5185,32394,yes,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1004393/YEAR/2023/JSON
+Chemicals,THE NUTRASWEET COMPANY,AUGUSTA,0,0,0,no,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1001740/YEAR/2023/JSON
+Chemicals,Nitrous Oxide Corp,Lawrenceville,0,0,0,no,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1003868/YEAR/2023/JSON
+Chemicals,"PQ Corporation - Augusta, GA",Augusta,0,0,0,no,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1005224/YEAR/2023/JSON
+Chemicals,DSM CHEMICALS NORTH AMERICA INCORPORATED,AUGUSTA,0,0,0,no,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1006428/YEAR/2023/JSON
+Chemicals,"Flint Hills Resources Camilla, LLC",Pelham,0,0,0,no,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1006863/YEAR/2023/JSON
+Chemicals,"RMS of GEORGIA, LLC",ALPHARETTA,0,0,0,no,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1013013/YEAR/2023/JSON
+Chemicals,Pinova Inc.,Brunswick,0,0,0,no,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1014400/YEAR/2023/JSON
+Pulp and paper,"RAYONIER PERFORMANCE FIBERS LLC, JESUP MILL",JESUP,239187,2185834,2425021,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1001807/YEAR/2023/JSON
+Pulp and paper,"Brunswick Cellulose, Inc.",Brunswick,429604,1524130,1953734,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1002733/YEAR/2023/JSON
+Pulp and paper,GEORGIA-PACIFIC CEDAR SPRINGS LLC,CEDAR SPRINGS,571921,1333890,1905811,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1002823/YEAR/2023/JSON
+Pulp and paper,Graphic Packaging International - Augusta,Augusta,397228,1445142,1842370,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1006731/YEAR/2023/JSON
+Pulp and paper,INTERNATIONAL PAPER SAVANNA MILL,SAVANNAH,396516,1261534,1658050,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1006803/YEAR/2023/JSON
+Pulp and paper,GRAPHIC PACKAGING INTERNATIONAL,MACON,135245,1369334,1504579,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1003470/YEAR/2023/JSON
+Pulp and paper,International Paper ROME LINERBOARD MILL,ROME,173480,1263907,1437387,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1006760/YEAR/2023/JSON
+Pulp and paper,PACKAGING CORP. OF AMERICA,VALDOSTA,72717,1099901,1172618,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1003280/YEAR/2023/JSON
+Pulp and paper,International Paper - Flint River Mill,Oglethorpe,97188,1025428,1122616,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1006209/YEAR/2023/JSON
+Pulp and paper,International Paper-Port Wentworth,Port Wentworth,108097,996130,1104227,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1004901/YEAR/2023/JSON
+Pulp and paper,Interstate Paper LLC dba DSSmith Riceboro,RICEBORO,82297,516898,599195,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1004886/YEAR/2023/JSON
+Pulp and paper,GEORGIA-PACIFIC SAVANNAH RIVER LLC,RINCON,469919,0,469919,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1007453/YEAR/2023/JSON
+Pulp and paper,PRATT INDUSTRIES MILL DIV CONYERS,CONYERS,81629,138501,220130,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1006377/YEAR/2023/JSON
+Pulp and paper,PROCTER & GAMBLE,ALBANY,141081,0,141081,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1002036/YEAR/2023/JSON
+Pulp and paper,Irving Consumer Products Inc - Macon,Macon,110966,0,110966,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1013821/YEAR/2023/JSON
+Pulp and paper,"SP Fiber Technologies Southeast, LLC",DUBLIN,102078,0,102078,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1000240/YEAR/2023/JSON
+Pulp and paper,CARAUSTAR MILL GROUP INC AUSTELL BOXBOARD MILLS,AUSTELL,71006,0,71006,not used: mills are tested on headcount,https://data.epa.gov/efservice/PUB_FACTS_SECTOR_GHG_EMISSION/FACILITY_ID/1004554/YEAR/2023/JSON
