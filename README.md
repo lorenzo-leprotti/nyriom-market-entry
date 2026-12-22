@@ -4,7 +4,7 @@ Where should a scaffolding-robot maker sell first in Georgia, to whom, and in wh
 market-entry case built only from public data and shipped as an interactive app instead of a
 slide deck.
 
-**Live app:** _link to be added after deploy_
+**Live app:** https://nyriom-market-entry.streamlit.app/
 
 ![The 28 sites on the Targets page](docs/screenshots/targets.png)
 
